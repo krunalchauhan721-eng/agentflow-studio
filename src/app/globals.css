@@ -1,0 +1,46 @@
+@import "tailwindcss";
+
+:root {
+  --bg-app: #0b0c0e;
+  --bg-card: #121418;
+  --bg-elevated: #1a1d23;
+  --border-subtle: #252932;
+  --text-primary: #f3eee6;
+  --text-muted: #98938b;
+  --accent-tangerine: #ff8a3d;
+  --accent-butter: #ffd45c;
+  --accent-sage: #8fd694;
+  --accent-blush: #ff9eb1;
+  --font-sans: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+}
+
+body {
+  background-color: var(--bg-app);
+  color: var(--text-primary);
+  font-family: var(--font-sans), ui-sans-serif, system-ui, sans-serif;
+}
+
+.canvas-grid {
+  background-image: radial-gradient(rgba(255, 255, 255, 0.08) 1px, transparent 1px);
+  background-size: 22px 22px;
+}
+
+@keyframes flowPulse {
+  0% {
+    opacity: 0.35;
+    transform: translateY(-4px);
+  }
+  50% {
+    opacity: 1;
+    transform: translateY(2px);
+  }
+  100% {
+    opacity: 0.35;
+    transform: translateY(-4px);
+  }
+}
+
+.flow-connector-active {
+  animation: flowPulse 1.1s ease-in-out infinite;
+}
